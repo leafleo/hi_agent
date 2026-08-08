@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "id": "mistral-large-latest",
+      "name": "Mistral Large",
+      "context_window": 128000,
+      "max_output_tokens": 8192,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false
+    },
+    {
+      "id": "mistral-medium-latest",
+      "name": "Mistral Medium",
+      "context_window": 32000,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false
+    },
+    {
+      "id": "mistral-small-latest",
+      "name": "Mistral Small",
+      "context_window": 32000,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false
+    },
+    {
+      "id": "open-mistral-7b",
+      "name": "Open Mistral 7B",
+      "context_window": 32000,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false
+    },
+    {
+      "id": "open-mixtral-8x7b",
+      "name": "Open Mixtral 8x7B",
+      "context_window": 32000,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[project]
+name = "hi-coding-agent"
+version = "0.1.0"
+description = "CLI entrypoint and built-in tools for hi"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "hi contributors"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "hi-agent",
+    "hi-tui",
+    "typer>=0.12,<1",
+    "click>=8.1,<9",
+    "psutil>=5.9,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-mock",
+    "mypy",
+    "ruff",
+]
+
+[project.scripts]
+hi = "hi_coding_agent.cli:app"
+
+[tool.uv.sources]
+hi-agent = {workspace = true}
+hi-tui = {workspace = true}
+
+[build-system]
+requires = ["uv_build>=0.1.0"]
+build-backend = "uv_build"

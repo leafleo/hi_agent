@@ -1,0 +1,124 @@
+{
+  "models": [
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "context_window": 128000,
+      "max_output_tokens": 16384,
+      "supports_tools": true,
+      "supports_vision": true,
+      "supports_thinking": false,
+      "api": "openai_responses",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 2.5,
+            "output_cost_per_million": 10.0,
+            "cache_read_cost_per_million": 1.25,
+            "cache_write_cost_per_million": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "context_window": 128000,
+      "max_output_tokens": 16384,
+      "supports_tools": true,
+      "supports_vision": true,
+      "supports_thinking": false,
+      "api": "openai_responses",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 0.15,
+            "output_cost_per_million": 0.6,
+            "cache_read_cost_per_million": 0.075,
+            "cache_write_cost_per_million": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-4-turbo",
+      "name": "GPT-4 Turbo",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": true,
+      "supports_thinking": false,
+      "api": "openai_completions",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 10.0,
+            "output_cost_per_million": 30.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo",
+      "name": "GPT-3.5 Turbo",
+      "context_window": 16385,
+      "max_output_tokens": 4096,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": false,
+      "api": "openai_completions",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 0.5,
+            "output_cost_per_million": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "o1-preview",
+      "name": "o1 Preview",
+      "context_window": 128000,
+      "max_output_tokens": 32768,
+      "supports_tools": true,
+      "supports_vision": true,
+      "supports_thinking": true,
+      "reasoning": true,
+      "api": "openai_responses",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 15.0,
+            "output_cost_per_million": 60.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "o1-mini",
+      "name": "o1 Mini",
+      "context_window": 128000,
+      "max_output_tokens": 65536,
+      "supports_tools": true,
+      "supports_vision": false,
+      "supports_thinking": true,
+      "reasoning": true,
+      "api": "openai_responses",
+      "cost": {
+        "tiers": [
+          {
+            "up_to_tokens": null,
+            "input_cost_per_million": 3.0,
+            "output_cost_per_million": 12.0
+          }
+        ]
+      }
+    }
+  ]
+}

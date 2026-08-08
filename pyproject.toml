@@ -1,0 +1,49 @@
+[project]
+name = "hi"
+version = "0.1.0"
+description = "Terminal AI coding agent - Python port of pi"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "hi contributors"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/hi_ai",
+    "packages/hi_agent",
+    "packages/hi_tui",
+    "packages/hi_coding_agent",
+]
+
+[tool.uv.sources]
+hi-ai = {path = "packages/hi_ai", editable = true}
+hi-agent = {path = "packages/hi_agent", editable = true}
+hi-tui = {path = "packages/hi_tui", editable = true}
+hi-coding-agent = {path = "packages/hi_coding_agent", editable = true}
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+indent-width = 4
+
+[tool.ruff.lint]
+ignore = ["BLE001", "S112"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["packages/*/tests", "tests"]
+pythonpath = ["packages/*/src"]

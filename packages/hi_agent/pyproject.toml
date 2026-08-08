@@ -1,0 +1,41 @@
+[project]
+name = "hi-agent"
+version = "0.1.0"
+description = "Core agent runtime for hi"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "hi contributors"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "hi-ai",
+    "pydantic>=2.6,<3",
+    "pydantic-settings>=2.2,<3",
+    "aiofiles>=23.2,<24",
+    "filelock>=3.13,<4",
+    "jsonlines>=4.0,<5",
+    "ruamel.yaml>=0.18,<1",
+    "pathspec>=0.12,<1",
+    "wcmatch>=8.4,<9",
+    "diff-match-patch",
+    "python-frontmatter>=1.0,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-mock",
+    "mypy",
+    "ruff",
+]
+
+[tool.uv.sources]
+hi-ai = {workspace = true}
+
+[build-system]
+requires = ["uv_build>=0.1.0"]
+build-backend = "uv_build"
