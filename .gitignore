@@ -17,6 +17,6 @@ uv.lock
 .env.local
 .idea/
 .vscode/
-openspec
-.opencode
+.opencode/
+openspec/
 .python-version
